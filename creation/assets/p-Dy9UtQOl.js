@@ -1,0 +1,1 @@
+import{_ as t,f as n,o as r,y as a,w as s,a1 as c}from"./p-C7Q-wNlz.js";const _={};function f(i,e){const o=n("RouterLink");return r(),a(o,{to:"/creation"},{default:s(()=>[...e[0]||(e[0]=[c("返回创作模板",-1)])]),_:1})}const l=t(_,[["render",f]]);export{l as default};
